@@ -10,7 +10,7 @@ redirect_from:
 Lab Introduction
 ------
 <div style="font-size:16px;">
-Affiliated with the <b>Tsinghua Shenzhen International Graduate School, Tsinghua University</b>, the <b>Intelligent Interaction Group (IIGROUP)</b> is led by Professor Yujiu Yang. Our group is dedicated to advancing the frontiers of artificial intelligence under the motto: <b>"More intelligent, more interactive."</b><br><br>
+Affiliated with the <b>Tsinghua Shenzhen International Graduate School, Tsinghua University</b>, the <b>Intelligent Interaction Group (IIGROUP)</b> is led by Professor Yujiu Yang. Our group advances the frontiers of artificial intelligence under the motto: <b>"More intelligent, more interactive."</b><br><br>
 Our research interests are broad and foundational, encompassing the full stack of modern AI. We focus on four primary pillars:
     <ol>
         <li>Fundamental AI Methods, including large-scale model training, deep learning algorithms, interpretability, and AI safety;</li>

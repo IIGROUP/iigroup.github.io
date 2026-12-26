@@ -24,6 +24,21 @@ Research Areas
 ------
 <img src="../images/research area.png" style="width:100%; height:auto;" />
 
+**关于实习申请的声明**
+
+1. **课题组从未发布任何收费实习信息。** 请勿相信任何中介、代理或广告宣传。课题组招收实习生不收取任何费用；相反，一般情况下课题组会为实习生提供一定的津贴支持。凡以 “付费内推”“保录取实习”“收取项目费” 等名义收取费用的，均与课题组无关。
+2. **课题组成员与毕业生名单均在课题组网站公开列出。** 如收到任何以课题组成员或毕业生名义发布的信息、承诺或招募，请谨慎核实，并可直接向课题组负责人杨余久老师求证。
+
+**Note to Prospective International Students：**
+Thank you for your interest in our group. Because of the volume of inquiries we receive, we unfortunately cannot reply to each message individually. Please read the following before writing to us.
+
+**For International Master's applicants:** 
+- Please submit your application through the official admission procedure of the relevant program. Our group recruits master's students through the IID (Internet + Innovation Design), AI, and BD (Big Data) programs.
+Supervisor matching is arranged only after you have been admitted through the formal application process. We cannot confirm supervision or issue any pre-acceptance letter beforehand.
+- If you need a recommendation letter for the CSC Scholarship, please note that it can only be considered after you have passed the admission interview for your program.
+- 
+**For International PhD applicants:** We regret that there will be no available PhD positions for the 2027 and 2028 intakes. Please plan accordingly.
+
 News
 ------
 <div style="

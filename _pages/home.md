@@ -36,7 +36,7 @@ Thank you for your interest in our group. Because of the volume of inquiries we 
 - Please submit your application through the official admission procedure of the relevant program. Our group recruits master's students through the IID (Internet + Innovation Design), AI, and BD (Big Data) programs.
 Supervisor matching is arranged only after you have been admitted through the formal application process. We cannot confirm supervision or issue any pre-acceptance letter beforehand.
 - If you need a recommendation letter for the CSC Scholarship, please note that it can only be considered after you have passed the admission interview for your program.
-- 
+
 **For International PhD applicants:** We regret that there will be no available PhD positions for the 2027 and 2028 intakes. Please plan accordingly.
 
 News
